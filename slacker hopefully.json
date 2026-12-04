@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "name": "slacker hopefully",
+  "rules": [
+    {
+      "note": "",
+      "label": "Right Tall Arm",
+      "assetId": "101280988385639",
+      "match": { "meshId": "rbxassetid://71855239988337", "textureId": "rbxassetid://97013416134278" },
+      "limb": "Right Arm",
+      "pos": [-0.0006, 1.8119, 0.0005],
+      "rot": [0, 0, 0],
+      "disabled": false
+    },
+    {
+      "note": "",
+      "label": "Left Tall Arm",
+      "assetId": "136738221610709",
+      "match": { "meshId": "rbxassetid://71855239988337", "textureId": "rbxassetid://97013416134278" },
+      "limb": "Left Arm",
+      "pos": [0.0001, 1.8641, 0],
+      "rot": [0, 0, 0],
+      "disabled": false
+    },
+    {
+      "note": "",
+      "label": "Scary Glitchy Torso (Addon)",
+      "assetId": "132202586099412",
+      "match": { "meshId": "rbxassetid://100411623264533", "textureId": "rbxassetid://72487968357321" },
+      "limb": "Torso",
+      "pos": [0, 1.8, 0],
+      "rot": [0, 0, 0],
+      "disabled": false
+    },
+    {
+      "note": "",
+      "label": "Slacker Head",
+      "assetId": "78668837578843",
+      "match": { "meshId": "rbxassetid://130805815582259", "textureId": "rbxassetid://117456014528638" },
+      "limb": "Head",
+      "pos": [0, 1.8, 0],
+      "rot": [180, 0, 180],
+      "disabled": false
+    },
+    {
+      "note": "",
+      "label": "Thin Hammer Head [Black]",
+      "assetId": "120111604252410",
+      "match": { "meshId": "rbxassetid://83395427313429", "textureId": "rbxassetid://97148121718581" },
+      "limb": "Right Leg",
+      "pos": [0, 1.9986, -0.007],
+      "rot": [178.9551, -0.0855, -90.0006],
+      "disabled": false
+    },
+    {
+      "note": "",
+      "label": "Literal Hammer Head [Black]",
+      "assetId": "88886554182275",
+      "match": { "meshId": "rbxassetid://83395427313429", "textureId": "rbxassetid://97148121718581" },
+      "limb": "Left Leg",
+      "pos": [0, 1.9867, 0.0104],
+      "rot": [179.7675, 89.8012, 89.6717],
+      "disabled": false
+    },
+    {
+      "note": "",
+      "label": "(L) Black Arm 1.0",
+      "assetId": "111787383238402",
+      "match": { "meshId": "rbxassetid://100128920324073", "textureId": "rbxassetid://133680105074740" },
+      "limb": "Left Leg",
+      "pos": [0.0767, -0.1444, 0.0129],
+      "rot": [68.4324, -6.7455, 101.3868],
+      "disabled": false
+    },
+    {
+      "note": "",
+      "label": "(R) Black arm 1.0",
+      "assetId": "89328465080930",
+      "match": { "meshId": "rbxassetid://130309145260656", "textureId": "rbxassetid://93374633946646" },
+      "limb": "Right Leg",
+      "pos": [0.082, 0.0341, 0.0123],
+      "rot": [99.1134, 18.6734, 161.4512],
+      "disabled": false
+    }
+  ]
+}
